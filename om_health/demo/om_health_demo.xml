@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="location_clinic" model="om.health.location">
+        <field name="name">Green Hill Clinic</field>
+        <field name="kind">facility</field>
+    </record>
+    <record id="location_room_1" model="om.health.location">
+        <field name="name">Room 1</field>
+        <field name="kind">room</field>
+        <field name="parent_id" ref="location_clinic"/>
+    </record>
+    <record id="location_room_2" model="om.health.location">
+        <field name="name">Room 2</field>
+        <field name="kind">room</field>
+        <field name="parent_id" ref="location_clinic"/>
+    </record>
+
+    <record id="practitioner_admin" model="om.health.practitioner">
+        <field name="user_id" ref="base.user_admin"/>
+        <field name="profession">doctor</field>
+        <field name="specialty_ids" eval="[Command.set([ref('specialty_general_practice')])]"/>
+    </record>
+    <record id="practitioner_amina" model="om.health.practitioner">
+        <field name="name">Dr. Amina Njoroge</field>
+        <field name="profession">doctor</field>
+        <field name="license_number">DEMO-1042</field>
+        <field name="specialty_ids" eval="[Command.set([ref('specialty_pediatrics')])]"/>
+    </record>
+    <record id="base.user_admin" model="res.users">
+        <field name="group_ids" eval="[Command.link(ref('group_health_reception')), Command.link(ref('group_health_practitioner'))]"/>
+    </record>
+
+    <record id="patient_maria" model="om.health.patient">
+        <field name="name">Maria Lopez (demo)</field>
+        <field name="birth_date">1984-05-12</field>
+        <field name="sex">female</field>
+        <field name="blood_group">o+</field>
+        <field name="phone">+1 555 0101</field>
+        <field name="practitioner_id" ref="practitioner_admin"/>
+    </record>
+    <record id="patient_tom" model="om.health.patient">
+        <field name="name">Tom Lopez (demo)</field>
+        <field name="birth_date" eval="(DateTime.today() - relativedelta(months=7)).strftime('%Y-%m-%d')"/>
+        <field name="sex">male</field>
+        <field name="practitioner_id" ref="practitioner_amina"/>
+        <field name="contact_ids" eval="[Command.create({'partner_id': ref('patient_maria_res_partner'), 'relation': 'parent', 'is_guardian': True})]"/>
+    </record>
+    <record id="patient_john" model="om.health.patient">
+        <field name="name">John Okafor (demo)</field>
+        <field name="birth_date">1951-11-03</field>
+        <field name="is_birth_date_estimated" eval="True"/>
+        <field name="sex">male</field>
+    </record>
+
+    <record id="encounter_maria" model="om.health.encounter">
+        <field name="patient_id" ref="patient_maria"/>
+        <field name="practitioner_id" ref="practitioner_admin"/>
+        <field name="location_id" ref="location_room_1"/>
+        <field name="reason">Cough for a week</field>
+    </record>
+    <record id="encounter_tom" model="om.health.encounter">
+        <field name="patient_id" ref="patient_tom"/>
+        <field name="practitioner_id" ref="practitioner_amina"/>
+        <field name="location_id" ref="location_room_2"/>
+        <field name="date" eval="DateTime.now() + relativedelta(hours=1)"/>
+        <field name="reason">Vaccination</field>
+    </record>
+</odoo>

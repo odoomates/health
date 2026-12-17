@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="module_category_health" model="ir.module.category">
+        <field name="name">Health</field>
+        <field name="sequence">10</field>
+    </record>
+
+    <!-- One choice per privilege: the doctor of a small practice can have them all -->
+    <record id="privilege_front_desk" model="res.groups.privilege">
+        <field name="name">Front Desk</field>
+        <field name="sequence">1</field>
+        <field name="category_id" ref="module_category_health"/>
+    </record>
+    <record id="privilege_care" model="res.groups.privilege">
+        <field name="name">Care</field>
+        <field name="sequence">2</field>
+        <field name="category_id" ref="module_category_health"/>
+    </record>
+    <record id="privilege_billing" model="res.groups.privilege">
+        <field name="name">Health Billing</field>
+        <field name="sequence">3</field>
+        <field name="category_id" ref="module_category_health"/>
+    </record>
+    <record id="privilege_administration" model="res.groups.privilege">
+        <field name="name">Health Administration</field>
+        <field name="sequence">4</field>
+        <field name="category_id" ref="module_category_health"/>
+    </record>
+
+    <record id="group_health_user" model="res.groups">
+        <field name="name">Health: any role</field>
+        <field name="comment">Given by every role of the health apps.</field>
+        <field name="implied_ids" eval="[Command.link(ref('base.group_user'))]"/>
+    </record>
+    <record id="group_health_clinical" model="res.groups">
+        <field name="name">Health: clinical data</field>
+        <field name="comment">Sees the clinical data of the patients they take care of. Given by the care roles.</field>
+        <field name="implied_ids" eval="[Command.link(ref('group_health_user')), Command.link(ref('base.group_partner_manager'))]"/>
+    </record>
+
+    <record id="group_health_reception" model="res.groups">
+        <field name="name">Reception</field>
+        <field name="comment">Registers patients and plans visits. Sees no clinical data.</field>
+        <field name="privilege_id" ref="privilege_front_desk"/>
+        <field name="implied_ids" eval="[Command.link(ref('group_health_user')), Command.link(ref('base.group_partner_manager'))]"/>
+    </record>
+    <record id="group_health_nurse" model="res.groups">
+        <field name="name">Nurse</field>
+        <field name="comment">The open visits of their places, and the patients of their care team.</field>
+        <field name="sequence">10</field>
+        <field name="privilege_id" ref="privilege_care"/>
+        <field name="implied_ids" eval="[Command.link(ref('group_health_clinical'))]"/>
+    </record>
+    <record id="group_health_practitioner" model="res.groups">
+        <field name="name">Practitioner</field>
+        <field name="comment">Their patients, and the patients of their care team.</field>
+        <field name="sequence">20</field>
+        <field name="privilege_id" ref="privilege_care"/>
+        <field name="implied_ids" eval="[Command.link(ref('group_health_clinical'))]"/>
+    </record>
+    <record id="group_health_billing" model="res.groups">
+        <field name="name">Billing</field>
+        <field name="comment">Sees who the patients are and their visits. Sees no clinical data.</field>
+        <field name="privilege_id" ref="privilege_billing"/>
+        <field name="implied_ids" eval="[Command.link(ref('group_health_user'))]"/>
+    </record>
+    <record id="group_health_manager" model="res.groups">
+        <field name="name">Health Manager</field>
+        <field name="comment">Settings, places, practitioners, merge of files and the access log. Sees no clinical data.</field>
+        <field name="privilege_id" ref="privilege_administration"/>
+        <field name="implied_ids" eval="[Command.link(ref('group_health_user')), Command.link(ref('base.group_partner_manager'))]"/>
+        <field name="user_ids" eval="[Command.link(ref('base.user_root')), Command.link(ref('base.user_admin'))]"/>
+    </record>
+</odoo>

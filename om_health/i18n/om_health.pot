@@ -1,0 +1,2452 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* om_health
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 10:01+0000\n"
+"PO-Revision-Date: 2026-12-17 10:01+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_emergency_access.py:0
+msgid ""
+"%(user)s opened the file %(number)s with the emergency access. Please check "
+"the reason."
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_identifier.py:0
+msgid "%(value)s is not a valid %(type)s."
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_patient.py:0
+msgid "%s days"
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_patient.py:0
+msgid "%s months"
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_patient.py:0
+msgid "%s years"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.res_config_settings_view_form
+msgid "<span class=\"ms-2\">hours</span>"
+msgstr ""
+
+#. module: om_health
+#: model:ir.module.module,description:base.module_om_health
+msgid ""
+"======\n"
+"Health\n"
+"======\n"
+"\n"
+"The base of the Odoo Mates health suite: patients, practitioners, places, visits, roles and\n"
+"the log of who opened a file.\n"
+"\n"
+"**Stage: alpha.** The fields can still change, and no upgrade is promised yet. Try it with the\n"
+"demo data, not with real patients.\n"
+"\n"
+"Set it up\n"
+"=========\n"
+"\n"
+"1. *Settings > Users*: give each user a role. *Front Desk*, *Care*, *Health Billing* and *Health\n"
+"   Administration* are separate: in a small practice one person can have them all.\n"
+"2. *Health > Configuration > Places*: the facility and its rooms; wards and beds in a hospital.\n"
+"3. *Health > Configuration > Practitioners*: the people who give care, with their login. It is how\n"
+"   they find their patients. Nurses also need the places where they work.\n"
+"4. *Health > Configuration > Settings*: do practitioners see only their patients, or all of them?\n"
+"\n"
+"Use it\n"
+"======\n"
+"\n"
+"* *Patients*: one file per person, with a record number. Somebody arrived without a name? Tick *Not\n"
+"  Identified*, and merge the file into the right one later.\n"
+"* *Visits*: plan, *Patient Arrived*, *Start*, *Finish*.\n"
+"* *Emergency Access*: a practitioner opens the file of a patient who is not theirs, for some hours\n"
+"  and with a reason. The health managers are told.\n"
+"* *Privacy > Access Log*: who opened, exported or printed which file. Nobody can change it.\n"
+"\n"
+"Good to know\n"
+"============\n"
+"\n"
+"* A patient file is never deleted: it is archived, or merged.\n"
+"* Two contacts that both have a patient file cannot be merged from the contacts. Merge the files.\n"
+"* Grouped figures (pivot, graph) are not written in the access log.\n"
+"* This app gives no medical advice. Whoever installs it answers for the laws of their country.\n"
+"\n"
+"For developers\n"
+"==============\n"
+"\n"
+"PLAN.md, in this folder, tells what the other apps can use.\n"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.actions.act_window,help:om_health.om_health_location_action
+msgid ""
+"A clinic needs a facility and its rooms. A hospital adds buildings, wards "
+"and beds."
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_patient.py:0
+msgid "A patient cannot be their own guardian or emergency contact."
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_patient.py:0
+msgid ""
+"A patient file cannot be deleted. Archive it, or merge it into the right "
+"one."
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_patient.py:0
+msgid "A patient file cannot be duplicated."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_patient__is_unidentified
+msgid "A patient who arrived without a known identity."
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_location.py:0
+msgid "A place cannot be inside itself."
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.res_config_settings_view_form
+msgid ""
+"A small practice may let everybody see all the patients. Each opening of a "
+"file is logged in both cases."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.constraint,message:om_health.constraint_om_health_encounter_dates_order
+msgid "A visit cannot end before it starts."
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_encounter.py:0
+msgid "A visit that took place cannot be deleted."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_patient__blood_group__a+
+msgid "A+"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_patient__blood_group__a-
+msgid "A-"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_patient__blood_group__ab+
+msgid "AB+"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_patient__blood_group__ab-
+msgid "AB-"
+msgstr ""
+
+#. module: om_health
+#: model:ir.actions.act_window,name:om_health.om_health_access_log_action
+#: model:ir.ui.menu,name:om_health.menu_access_log
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_access_log_view_list
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_access_log_view_search
+msgid "Access Log"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model,name:om_health.model_om_health_access_log
+msgid "Access to a Patient File"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access__message_needaction
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__message_needaction
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__message_needaction
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier_type__active
+#: model:ir.model.fields,field_description:om_health.field_om_health_location__active
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__active
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__active
+#: model:ir.model.fields,field_description:om_health.field_om_health_specialty__active
+msgid "Active"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__active_lang_count
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__active_lang_count
+msgid "Active Lang Count"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__activity_ids
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__activity_ids
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__activity_exception_decoration
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__activity_exception_decoration
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__activity_plans_ids
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__activity_plans_ids
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__activity_plans_ids
+msgid "Activity Plans"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__activity_state
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__activity_state
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__activity_type_icon
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__activity_type_icon
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.actions.act_window,help:om_health.om_health_practitioner_action
+msgid "Add the people who take care of patients"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__additional_identifiers
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__additional_identifiers
+msgid "Additional Identifiers"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_form
+msgid "Address"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__address
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__address
+msgid "Address (without name)"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__type
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__type
+msgid "Address Type"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__type_address_label
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__type_address_label
+msgid "Address Type Description"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__address_inline
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__address_inline
+msgid "Address inline (without name)"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__age
+msgid "Age"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_practitioner_view_form
+msgid "All companies"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_patient__lang
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__lang
+msgid ""
+"All the emails and documents sent to this contact will be translated in this"
+" language."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__res_company__health_care_scope__all
+msgid "All the patients"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.constraint,message:om_health.constraint_res_company_health_emergency_hours_positive
+msgid "An emergency access lasts from 1 to 72 hours."
+msgstr ""
+
+#. module: om_health
+#: model:om.health.specialty,name:om_health.specialty_anesthesiology
+msgid "Anesthesiology"
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_identifier.py:0
+msgid "Another patient already has the %(type)s %(value)s."
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_location_view_form
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_form
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_search
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_practitioner_view_form
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_practitioner_view_search
+msgid "Archived"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_merge_wizard_view_form
+msgid "Are both files of the same person?"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_encounter__state__arrived
+msgid "Arrived"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__date_arrival
+msgid "Arrived At"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_encounter__kind__home
+msgid "At Home"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access__message_attachment_count
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__message_attachment_count
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__message_attachment_count
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__available_additional_identifiers_metadata
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__available_additional_identifiers_metadata
+msgid "Available Additional Identifiers Metadata"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__avatar_1920
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__avatar_1920
+msgid "Avatar"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__avatar_1024
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__avatar_1024
+msgid "Avatar 1024"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__avatar_128
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__avatar_128
+msgid "Avatar 128"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__avatar_256
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__avatar_256
+msgid "Avatar 256"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__avatar_512
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__avatar_512
+msgid "Avatar 512"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_patient__blood_group__b+
+msgid "B+"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_patient__blood_group__b-
+msgid "B-"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__bank_ids
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__bank_ids
+msgid "Banks"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__barcode
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__barcode
+msgid "Barcode"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_location__kind__bed
+msgid "Bed"
+msgstr ""
+
+#. module: om_health
+#: model:res.groups,name:om_health.group_health_billing
+msgid "Billing"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access_wizard__birth_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__birth_date
+msgid "Birth Date"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__is_blacklisted
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__is_blacklisted
+msgid "Blacklist"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__blood_group
+msgid "Blood Group"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__message_bounce
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__message_bounce
+msgid "Bounce"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_patient_contact__relation__sibling
+msgid "Brother or Sister"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_location__kind__building
+msgid "Building"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient_contact__is_emergency
+msgid "Call in an Emergency"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_emergency_access_wizard_view_form
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_merge_wizard_view_form
+msgid "Cancel"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_encounter_view_form
+msgid "Cancel Visit"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_encounter__state__cancelled
+msgid "Cancelled"
+msgstr ""
+
+#. module: om_health
+#: model:om.health.specialty,name:om_health.specialty_cardiology
+msgid "Cardiology"
+msgstr ""
+
+#. module: om_health
+#: model:res.groups.privilege,name:om_health.privilege_care
+msgid "Care"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__team_ids
+msgid "Care Team"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__channel_member_ids
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__channel_member_ids
+msgid "Channel Member"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__channel_ids
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__channel_ids
+msgid "Channels"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_patient__is_company
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__is_company
+msgid "Check if the contact is a company, otherwise it is a person"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_patient__employee
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__employee
+msgid "Check this box if this contact is an Employee."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_patient_contact__relation__child
+msgid "Child"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.actions.act_window,help:om_health.om_health_practitioner_action
+msgid "Choose their login too: it is how they find their patients."
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_patient.py:0
+msgid "Choose two different files."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__city
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__city
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_form
+msgid "City"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__color
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__color
+msgid "Color Index"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__commercial_partner_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__commercial_partner_id
+msgid "Commercial Entity"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model,name:om_health.model_res_company
+#: model:ir.model.fields,field_description:om_health.field_om_health_access_log__company_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access__company_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__company_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_location__company_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__company_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__company_id
+msgid "Company"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__commercial_company_name
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__commercial_company_name
+msgid "Company Name Entity"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__contact_address
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__contact_address
+msgid "Complete Address"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__contact_address_inline
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__contact_address_inline
+msgid "Complete Address inline"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_location__complete_name
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__complete_name
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__complete_name
+msgid "Complete Name"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model,name:om_health.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: om_health
+#: model:ir.ui.menu,name:om_health.menu_configuration
+msgid "Configuration"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model,name:om_health.model_res_partner
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__partner_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient_contact__partner_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__partner_id
+msgid "Contact"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_patient__message_bounce
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__message_bounce
+msgid "Counter of the number of bounced emails for this contact"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier_type__country_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__country_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__country_id
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_form
+msgid "Country"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__country_code
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__country_code
+msgid "Country Code"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_access_log__create_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access__create_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access_wizard__create_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__create_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier__create_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier_type__create_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_location__create_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__create_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient_contact__create_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient_merge_wizard__create_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__create_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_specialty__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_access_log__create_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access__create_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access_wizard__create_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__create_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier__create_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier_type__create_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_location__create_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__create_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient_contact__create_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient_merge_wizard__create_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__create_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_specialty__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_access_log__date
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_emergency_access_view_list
+msgid "Date"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_encounter_view_search
+msgid "Day"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__death_date
+msgid "Death Date"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_form
+msgid "Deceased"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_patient_contact__is_guardian
+msgid "Decides for the patient: a minor, or an adult under care."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_practitioner__profession__dentist
+msgid "Dentist"
+msgstr ""
+
+#. module: om_health
+#: model:om.health.specialty,name:om_health.specialty_dentistry
+msgid "Dentistry"
+msgstr ""
+
+#. module: om_health
+#: model:om.health.specialty,name:om_health.specialty_dermatology
+msgid "Dermatology"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.actions.act_window,help:om_health.om_health_location_action
+msgid "Describe your practice"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_base_partner_merge_automatic_wizard__display_name
+#: model:ir.model.fields,field_description:om_health.field_ir_actions_report__display_name
+#: model:ir.model.fields,field_description:om_health.field_om_health_access_log__display_name
+#: model:ir.model.fields,field_description:om_health.field_om_health_audit_mixin__display_name
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access__display_name
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access_wizard__display_name
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__display_name
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier__display_name
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier_type__display_name
+#: model:ir.model.fields,field_description:om_health.field_om_health_location__display_name
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__display_name
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient_contact__display_name
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient_merge_wizard__display_name
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__display_name
+#: model:ir.model.fields,field_description:om_health.field_om_health_specialty__display_name
+#: model:ir.model.fields,field_description:om_health.field_res_company__display_name
+#: model:ir.model.fields,field_description:om_health.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:om_health.field_res_partner__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_practitioner__profession__doctor
+msgid "Doctor"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_access_log__res_id
+msgid "Document ID"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_access_log__res_model
+msgid "Document Model"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient_merge_wizard__source_id
+msgid "Duplicate"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_patient__partner_share
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__partner_share
+msgid ""
+"Either customer (not a user), either shared user. Indicated the current "
+"partner is a customer without access or with a limited access created for "
+"sharing data."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__email
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__email
+msgid "Email"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_encounter__kind__emergency
+msgid "Emergency"
+msgstr ""
+
+#. module: om_health
+#: model:ir.actions.act_window,name:om_health.om_health_emergency_access_wizard_action
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__emergency_access_ids
+#: model:ir.ui.menu,name:om_health.menu_emergency
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_access_log_view_search
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_emergency_access_wizard_view_form
+#: model_terms:ir.ui.view,arch_db:om_health.res_config_settings_view_form
+msgid "Emergency Access"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model,name:om_health.model_om_health_emergency_access
+msgid "Emergency Access to a Patient File"
+msgstr ""
+
+#. module: om_health
+#: model:ir.actions.act_window,name:om_health.om_health_emergency_access_action
+#: model:ir.ui.menu,name:om_health.menu_emergency_accesses
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_emergency_access_view_list
+msgid "Emergency Accesses"
+msgstr ""
+
+#. module: om_health
+#: model:om.health.specialty,name:om_health.specialty_emergency_medicine
+msgid "Emergency Medicine"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_access_log__kind__emergency
+msgid "Emergency access"
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_emergency_access.py:0
+msgid "Emergency access to %s"
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_emergency_access.py:0
+msgid "Emergency access to a patient file"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__employee
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__employee
+msgid "Employee"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_patient__company_id
+msgid "Empty: the file is shared by all the companies."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_identifier_type__country_id
+msgid "Empty: used in all countries."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__encounter_count
+msgid "Encounter Count"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__is_birth_date_estimated
+msgid "Estimated"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier__expiry_date
+msgid "Expiry Date"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_access_log__kind__export
+msgid "Exported"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_access_log_view_search
+msgid "Exported or Printed"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_location__kind__facility
+msgid "Facility"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_patient__sex__female
+msgid "Female"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient_merge_wizard__patient_id
+msgid "File to Keep"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_emergency_access_wizard_view_form
+msgid "Find by Number"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_encounter_view_form
+msgid "Finish"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_encounter__state__finished
+msgid "Finished"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__date_end
+msgid "Finished At"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access__message_follower_ids
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__message_follower_ids
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__message_follower_ids
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access__message_partner_ids
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__message_partner_ids
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__message_partner_ids
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier_type__pattern
+msgid "Format"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_patient__email_formatted
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__email_formatted
+msgid "Format email address \"Name <email@domain>\""
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__email_formatted
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__email_formatted
+msgid "Formatted Email"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_patient_contact__relation__friend
+msgid "Friend"
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_patient.py:0
+msgid "From %s"
+msgstr ""
+
+#. module: om_health
+#: model:res.groups.privilege,name:om_health.privilege_front_desk
+msgid "Front Desk"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access_wizard__name
+msgid "Full Name"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__gender_identity
+msgid "Gender Identity"
+msgstr ""
+
+#. module: om_health
+#: model:om.health.specialty,name:om_health.specialty_general_practice
+msgid "General Practice"
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/wizard/emergency_access_wizard.py:0
+msgid "Give the number, or the full name and the date of birth."
+msgstr ""
+
+#. module: om_health
+#: model:res.groups,comment:om_health.group_health_user
+msgid "Given by every role of the health apps."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient_contact__is_guardian
+msgid "Guardian"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model,name:om_health.model_om_health_patient_contact
+msgid "Guardian or Emergency Contact"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__contact_ids
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_form
+msgid "Guardians and Emergency Contacts"
+msgstr ""
+
+#. module: om_health
+#: model:om.health.specialty,name:om_health.specialty_gynecology_and_obstetrics
+msgid "Gynecology and Obstetrics"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access__has_message
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__has_message
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__has_message
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__has_vat
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__has_vat
+msgid "Has Tax ID"
+msgstr ""
+
+#. module: om_health
+#: model:ir.module.category,name:om_health.module_category_health
+#: model:ir.module.module,shortdesc:base.module_om_health
+#: model:ir.ui.menu,name:om_health.menu_root
+#: model_terms:ir.ui.view,arch_db:om_health.res_config_settings_view_form
+msgid "Health"
+msgstr ""
+
+#. module: om_health
+#: model:res.groups.privilege,name:om_health.privilege_administration
+msgid "Health Administration"
+msgstr ""
+
+#. module: om_health
+#: model:res.groups.privilege,name:om_health.privilege_billing
+msgid "Health Billing"
+msgstr ""
+
+#. module: om_health
+#: model:res.groups,name:om_health.group_health_manager
+msgid "Health Manager"
+msgstr ""
+
+#. module: om_health
+#: model:res.groups,name:om_health.group_health_user
+msgid "Health: any role"
+msgstr ""
+
+#. module: om_health
+#: model:res.groups,name:om_health.group_health_clinical
+msgid "Health: clinical data"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_res_company__health_emergency_hours
+#: model:ir.model.fields,field_description:om_health.field_res_config_settings__health_emergency_hours
+msgid "Hours of an Emergency Access"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.res_config_settings_view_form
+msgid ""
+"How long a practitioner keeps the access to a file opened in an emergency."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_patient_contact__relation__partner
+msgid "Husband, Wife or Partner"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_base_partner_merge_automatic_wizard__id
+#: model:ir.model.fields,field_description:om_health.field_ir_actions_report__id
+#: model:ir.model.fields,field_description:om_health.field_om_health_access_log__id
+#: model:ir.model.fields,field_description:om_health.field_om_health_audit_mixin__id
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access__id
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access_wizard__id
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__id
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier__id
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier_type__id
+#: model:ir.model.fields,field_description:om_health.field_om_health_location__id
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__id
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient_contact__id
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient_merge_wizard__id
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__id
+#: model:ir.model.fields,field_description:om_health.field_om_health_specialty__id
+#: model:ir.model.fields,field_description:om_health.field_res_company__id
+#: model:ir.model.fields,field_description:om_health.field_res_config_settings__id
+#: model:ir.model.fields,field_description:om_health.field_res_partner__id
+msgid "ID"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__activity_exception_icon
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__activity_exception_icon
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_encounter__activity_exception_icon
+#: model:ir.model.fields,help:om_health.field_om_health_patient__activity_exception_icon
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_search
+msgid "Identifier"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__identifier_ids
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_form
+msgid "Identifiers"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_emergency_access__message_needaction
+#: model:ir.model.fields,help:om_health.field_om_health_encounter__message_needaction
+#: model:ir.model.fields,help:om_health.field_om_health_patient__message_needaction
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_emergency_access__message_has_error
+#: model:ir.model.fields,help:om_health.field_om_health_encounter__message_has_error
+#: model:ir.model.fields,help:om_health.field_om_health_patient__message_has_error
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_patient__is_blacklisted
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__is_blacklisted
+msgid ""
+"If the email address is on the blacklist, the contact won't receive mass "
+"mailing anymore, from any list"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__image_1920
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__image_1920
+msgid "Image"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__image_1024
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__image_1024
+msgid "Image 1024"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__image_128
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__image_128
+msgid "Image 128"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__image_256
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__image_256
+msgid "Image 256"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__image_512
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__image_512
+msgid "Image 512"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__in_my_care
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__in_my_care
+msgid "In My Care"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_encounter__state__in_progress
+msgid "In Progress"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_encounter__reason
+msgid "In the words of the patient."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_patient__sex__indeterminate
+msgid "Indeterminate"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__industry_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__industry_id
+msgid "Industry"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_encounter__kind__inpatient
+msgid "Inpatient"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_location__parent_id
+msgid "Inside"
+msgstr ""
+
+#. module: om_health
+#: model:om.health.identifier.type,name:om_health.identifier_type_insurance_card
+msgid "Insurance Card"
+msgstr ""
+
+#. module: om_health
+#: model:om.health.specialty,name:om_health.specialty_internal_medicine
+msgid "Internal Medicine"
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_patient.py:0
+msgid "Into %s"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__is_deceased
+msgid "Is Deceased"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access__message_is_follower
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__message_is_follower
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__message_is_follower
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__is_in_call
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__is_in_call
+msgid "Is In Call"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__is_license_expired
+msgid "Is License Expired"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__is_public
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__is_public
+msgid "Is Public"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__is_company
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__is_company
+msgid "Is a Company"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__function
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__function
+msgid "Job Position"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_access_log__kind
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__kind
+#: model:ir.model.fields,field_description:om_health.field_om_health_location__kind
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_access_log_view_search
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_encounter_view_search
+msgid "Kind"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__lang
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__lang
+msgid "Language"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_access_log__write_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access__write_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access_wizard__write_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__write_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier__write_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier_type__write_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_location__write_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__write_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient_contact__write_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient_merge_wizard__write_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__write_uid
+#: model:ir.model.fields,field_description:om_health.field_om_health_specialty__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_access_log__write_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access__write_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access_wizard__write_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__write_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier__write_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier_type__write_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_location__write_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__write_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient_contact__write_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient_merge_wizard__write_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__write_date
+#: model:ir.model.fields,field_description:om_health.field_om_health_specialty__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__partner_latitude
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__partner_latitude
+msgid "Latitude"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_practitioner_view_search
+msgid "License Expired"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__license_expiry
+msgid "License Expiry"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__license_number
+msgid "License Number"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model,name:om_health.model_om_health_audit_mixin
+msgid "Log of the Access to Patient Files"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__partner_longitude
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__partner_longitude
+msgid "Longitude"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__main_user_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__main_user_id
+msgid "Main User"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_patient__sex__male
+msgid "Male"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_encounter__activity_type_icon
+#: model:ir.model.fields,help:om_health.field_om_health_patient__activity_type_icon
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model,name:om_health.model_om_health_specialty
+msgid "Medical Specialty"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_merge_wizard_view_form
+msgid "Merge"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model,name:om_health.model_base_partner_merge_automatic_wizard
+msgid "Merge Partner Wizard"
+msgstr ""
+
+#. module: om_health
+#: model:ir.actions.act_window,name:om_health.om_health_patient_merge_action
+#: model:ir.model,name:om_health.model_om_health_patient_merge_wizard
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_merge_wizard_view_form
+msgid "Merge Two Patient Files"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_form
+msgid "Merge a Duplicate"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_access_log__kind__merge
+msgid "Merged"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__merged_into_id
+msgid "Merged Into"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access__message_has_error
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__message_has_error
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__message_has_error
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access__message_ids
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__message_ids
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__message_ids
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_practitioner__profession__midwife
+msgid "Midwife"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__my_activity_date_deadline
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__my_activity_date_deadline
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_search
+msgid "My Patients"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_encounter_view_search
+msgid "My Visits"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier_type__name
+#: model:ir.model.fields,field_description:om_health.field_om_health_location__name
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__name
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__name
+#: model:ir.model.fields,field_description:om_health.field_om_health_specialty__name
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_practitioner_view_form
+msgid "Name"
+msgstr ""
+
+#. module: om_health
+#: model:om.health.identifier.type,name:om_health.identifier_type_national_id
+msgid "National ID"
+msgstr ""
+
+#. module: om_health
+#: model:om.health.specialty,name:om_health.specialty_neurology
+msgid "Neurology"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__activity_date_deadline
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__activity_date_deadline
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__activity_summary
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__activity_summary
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__activity_type_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__activity_type_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: om_health
+#: model:res.groups.privilege,placeholder:om_health.privilege_administration
+#: model:res.groups.privilege,placeholder:om_health.privilege_billing
+#: model:res.groups.privilege,placeholder:om_health.privilege_care
+#: model:res.groups.privilege,placeholder:om_health.privilege_front_desk
+msgid "No"
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/wizard/emergency_access_wizard.py:0
+msgid "No single patient found. Please check what you typed."
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.actions.act_window,help:om_health.om_health_encounter_action
+msgid "No visit today"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__email_normalized
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__email_normalized
+msgid "Normalized Email"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_search
+msgid "Not Deceased"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__is_unidentified
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_search
+msgid "Not Identified"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_access_log__note
+msgid "Note"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__comment
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__comment
+msgid "Notes"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__name
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier__value
+msgid "Number"
+msgstr ""
+
+#. module: om_health
+#: model:om.health.identifier.type,name:om_health.identifier_type_old_number
+msgid "Number in the Old System"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access__message_needaction_counter
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__message_needaction_counter
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__message_needaction_counter
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access__message_has_error_counter
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__message_has_error_counter
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__message_has_error_counter
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_emergency_access__message_needaction_counter
+#: model:ir.model.fields,help:om_health.field_om_health_encounter__message_needaction_counter
+#: model:ir.model.fields,help:om_health.field_om_health_patient__message_needaction_counter
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_emergency_access__message_has_error_counter
+#: model:ir.model.fields,help:om_health.field_om_health_encounter__message_has_error_counter
+#: model:ir.model.fields,help:om_health.field_om_health_patient__message_has_error_counter
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_practitioner__profession__nurse
+#: model:res.groups,name:om_health.group_health_nurse
+msgid "Nurse"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_patient__blood_group__o+
+msgid "O+"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_patient__blood_group__o-
+msgid "O-"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier_type__is_unique
+msgid "One Patient per Value"
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_patient.py:0
+msgid "One of these files is already merged into another one."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__res_company__health_care_scope__team
+msgid "Only the patients they take care of"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_emergency_access_wizard_view_form
+msgid ""
+"Only to take care of a patient now. The access is logged with your reason, "
+"and the health managers are told."
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_encounter_view_search
+msgid "Open"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model,name:om_health.model_om_health_emergency_access_wizard
+msgid "Open a Patient File in an Emergency"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_emergency_access_wizard_view_form
+msgid "Open the File"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_access_log__kind__open
+msgid "Opened"
+msgstr ""
+
+#. module: om_health
+#: model:om.health.specialty,name:om_health.specialty_ophthalmology
+msgid "Ophthalmology"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_emergency_access_wizard_view_form
+msgid "Or by Name"
+msgstr ""
+
+#. module: om_health
+#: model:om.health.specialty,name:om_health.specialty_orthopedics
+msgid "Orthopedics"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_patient_contact__relation__other
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_practitioner__profession__other
+msgid "Other"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_patient_contact__relation__relative
+msgid "Other Relative"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_encounter__team_ids
+msgid "Others who take part in this visit, and see it."
+msgstr ""
+
+#. module: om_health
+#: model:om.health.specialty,name:om_health.specialty_otorhinolaryngology
+msgid "Otorhinolaryngology"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_encounter__kind__outpatient
+msgid "Outpatient"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_patient_contact__relation__parent
+msgid "Parent"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_location__parent_path
+msgid "Parent Path"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__parent_name
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__parent_name
+msgid "Parent name"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__same_vat_partner_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__same_vat_partner_id
+msgid "Partner with same Tax ID"
+msgstr ""
+
+#. module: om_health
+#: model:om.health.identifier.type,name:om_health.identifier_type_passport
+msgid "Passport"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model,name:om_health.model_om_health_patient
+#: model:ir.model.fields,field_description:om_health.field_om_health_access_log__patient_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access__patient_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__patient_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier__patient_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient_contact__patient_id
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_access_log_view_search
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_form
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_search
+msgid "Patient"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_encounter_view_form
+msgid "Patient Arrived"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model,name:om_health.model_om_health_identifier
+msgid "Patient Identifier"
+msgstr ""
+
+#. module: om_health
+#: model:ir.actions.act_window,name:om_health.om_health_patient_action
+#: model:ir.ui.menu,name:om_health.menu_patients
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_list
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_search
+msgid "Patients"
+msgstr ""
+
+#. module: om_health
+#: model:ir.module.module,summary:base.module_om_health
+msgid ""
+"Patients, practitioners, places, visits, roles and the log of who opened a "
+"file"
+msgstr ""
+
+#. module: om_health
+#: model:om.health.specialty,name:om_health.specialty_pediatrics
+msgid "Pediatrics"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_practitioner__profession__pharmacist
+msgid "Pharmacist"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__phone
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient_contact__phone
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__phone
+msgid "Phone"
+msgstr ""
+
+#. module: om_health
+#: model:om.health.specialty,name:om_health.specialty_physiotherapy
+msgid "Physiotherapy"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__location_id
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_location_view_form
+msgid "Place"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model,name:om_health.model_om_health_location
+msgid "Place of Care"
+msgstr ""
+
+#. module: om_health
+#: model:ir.actions.act_window,name:om_health.om_health_location_action
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__location_ids
+#: model:ir.ui.menu,name:om_health.menu_locations
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_location_view_list
+msgid "Places"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_location__child_ids
+msgid "Places Inside"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_encounter_view_form
+msgid "Plan Again"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.actions.act_window,help:om_health.om_health_encounter_action
+msgid "Plan a visit, or remove the filter to see the other days."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_encounter__state__planned
+msgid "Planned"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__date
+msgid "Planned For"
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/wizard/emergency_access_wizard.py:0
+msgid "Please explain the reason in some words."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model,name:om_health.model_om_health_practitioner
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__practitioner_id
+#: model:res.groups,name:om_health.group_health_practitioner
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_encounter_view_search
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_practitioner_view_form
+msgid "Practitioner"
+msgstr ""
+
+#. module: om_health
+#: model:ir.actions.act_window,name:om_health.om_health_practitioner_action
+#: model:ir.ui.menu,name:om_health.menu_practitioners
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_practitioner_view_list
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_practitioner_view_search
+msgid "Practitioners"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_res_company__health_care_scope
+#: model:ir.model.fields,field_description:om_health.field_res_config_settings__health_care_scope
+msgid "Practitioners and Nurses See"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.actions.act_window,help:om_health.om_health_patient_action
+msgid ""
+"Practitioners and nurses see the patients they take care of. The reception "
+"sees who they are, not their clinical data."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_access_log__kind__print
+msgid "Printed"
+msgstr ""
+
+#. module: om_health
+#: model:ir.ui.menu,name:om_health.menu_privacy
+#: model_terms:ir.ui.view,arch_db:om_health.res_config_settings_view_form
+msgid "Privacy"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__profession
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_practitioner_view_search
+msgid "Profession"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__properties
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__properties
+msgid "Properties"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__properties_base_definition_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__properties_base_definition_id
+msgid "Properties Base Definition"
+msgstr ""
+
+#. module: om_health
+#: model:om.health.specialty,name:om_health.specialty_psychiatry
+msgid "Psychiatry"
+msgstr ""
+
+#. module: om_health
+#: model:om.health.specialty,name:om_health.specialty_radiology
+msgid "Radiology"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access__reason
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access_wizard__reason
+msgid "Reason"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__reason
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_encounter_view_form
+msgid "Reason for the Visit"
+msgstr ""
+
+#. module: om_health
+#: model:res.groups,name:om_health.group_health_reception
+msgid "Reception"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__record_number
+msgid "Record Number"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access_wizard__number
+msgid "Record Number or Identifier"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__ref
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__ref
+msgid "Reference"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.actions.act_window,help:om_health.om_health_patient_action
+msgid "Register your first patient"
+msgstr ""
+
+#. module: om_health
+#: model:res.groups,comment:om_health.group_health_reception
+msgid "Registers patients and plans visits. Sees no clinical data."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_identifier_type__pattern
+msgid ""
+"Regular expression the value has to match, for example [0-9]{12}. Empty: "
+"anything."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__parent_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__parent_id
+msgid "Related Company"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__child_ids
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__child_ids
+msgid "Related Contacts"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient_contact__relation
+msgid "Relation"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_encounter__kind__remote
+msgid "Remote"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model,name:om_health.model_ir_actions_report
+msgid "Report Action"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__activity_user_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__activity_user_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_location__kind__room
+msgid "Room"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__rtc_session_ids
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__rtc_session_ids
+msgid "Rtc Session"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__user_id
+msgid "Salesperson"
+msgstr ""
+
+#. module: om_health
+#: model:res.groups,comment:om_health.group_health_clinical
+msgid ""
+"Sees the clinical data of the patients they take care of. Given by the care "
+"roles."
+msgstr ""
+
+#. module: om_health
+#: model:res.groups,comment:om_health.group_health_billing
+msgid "Sees who the patients are and their visits. Sees no clinical data."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__self
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__self
+msgid "Self"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier_type__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: om_health
+#: model:ir.actions.act_window,name:om_health.om_health_settings_action
+#: model:ir.ui.menu,name:om_health.menu_settings
+msgid "Settings"
+msgstr ""
+
+#. module: om_health
+#: model:res.groups,comment:om_health.group_health_manager
+msgid ""
+"Settings, places, practitioners, merge of files and the access log. Sees no "
+"clinical data."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__sex
+msgid "Sex at Birth"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__partner_share
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__partner_share
+msgid "Share Partner"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_form
+msgid "Shared by all companies"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__signup_type
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__signup_type
+msgid "Signup Token Type"
+msgstr ""
+
+#. module: om_health
+#: model:ir.actions.act_window,name:om_health.om_health_specialty_action
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__specialty_ids
+#: model:ir.ui.menu,name:om_health.menu_specialties
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_specialty_view_list
+msgid "Specialties"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_encounter_view_form
+msgid "Start"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__date_start
+msgid "Started At"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__state_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__state_id
+msgid "State"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__application_statistics
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__application_statistics
+msgid "Stats"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_encounter__state
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_encounter_view_search
+msgid "Status"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_encounter__activity_state
+#: model:ir.model.fields,help:om_health.field_om_health_patient__activity_state
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__street
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__street
+msgid "Street"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_form
+msgid "Street..."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__street2
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__street2
+msgid "Street2"
+msgstr ""
+
+#. module: om_health
+#: model:om.health.specialty,name:om_health.specialty_surgery
+msgid "Surgery"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__category_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__category_id
+msgid "Tags"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__vat
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__vat
+msgid "Tax ID"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__vat_label
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__vat_label
+msgid "Tax ID Label"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_patient__has_vat
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__has_vat
+msgid ""
+"Technical field indicating whether the Tax ID is not a placeholder.Returns "
+"False for placeholder values such as '/', 'NA', 'na', or an empty string."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_practitioner__profession__technician
+msgid "Technician"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_patient__country_code
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__country_code
+msgid ""
+"The ISO country code in two chars. \n"
+"You can use this field for quick search."
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_access_log.py:0
+msgid "The access log cannot be changed."
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_access_log.py:0
+msgid "The access log cannot be deleted."
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_patient.py:0
+msgid "The date of birth is in the future."
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_patient.py:0
+msgid "The date of death is before the date of birth."
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/wizard/emergency_access_wizard.py:0
+msgid "The emergency access is for practitioners and nurses."
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_patient.py:0
+msgid "The files %s were merged into this one."
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_identifier.py:0
+msgid "The format of %s is not valid."
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_form
+msgid ""
+"The identity of this patient is not known yet. Complete the file, or merge "
+"it into the right one."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_patient__user_id
+msgid "The internal user in charge of this contact."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__user_id
+msgid "The login of the practitioner. Their patients are found with it."
+msgstr ""
+
+#. module: om_health
+#: model:res.groups,comment:om_health.group_health_nurse
+msgid "The open visits of their places, and the patients of their care team."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_patient__in_my_care
+msgid "The patients the current user takes care of."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.constraint,message:om_health.constraint_om_health_patient_record_number_unique
+msgid "The record number must be unique."
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_encounter.py:0
+msgid ""
+"The status of the visit changed in the meantime. Please refresh the page."
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_merge_wizard_view_form
+msgid ""
+"The visits and the identifiers of the duplicate move to the file to keep. "
+"This cannot be undone."
+msgstr ""
+
+#. module: om_health
+#: model:res.groups,comment:om_health.group_health_practitioner
+msgid "Their patients, and the patients of their care team."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_practitioner__profession__therapist
+msgid "Therapist"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_patient__main_user_id
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__main_user_id
+msgid ""
+"There can be several users related to the same partner. When a single user "
+"is needed, this field attempts to find the most appropriate one."
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/wizard/base_partner_merge.py:0
+msgid "These contacts cannot be merged here. Please ask your administrator."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.constraint,message:om_health.constraint_om_health_patient_partner_unique
+msgid "This contact already has a patient file."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.constraint,message:om_health.constraint_om_health_practitioner_partner_unique
+msgid "This contact is already a practitioner."
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/res_partner.py:0
+msgid "This contact is used by other documents. Archive it instead."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_patient__email_normalized
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__email_normalized
+msgid ""
+"This field is used to search on email address as the primary email field can"
+" contain more than strictly an email address."
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_form
+msgid "This file was merged into"
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_encounter.py:0
+msgid "This file was merged into another one. Use that one."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.constraint,message:om_health.constraint_om_health_practitioner_user_unique
+msgid "This user is already a practitioner."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__tz
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__tz
+msgid "Timezone"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__tz_offset
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__tz_offset
+msgid "Timezone offset"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_encounter_view_search
+msgid "Today"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_identifier_type__is_unique
+msgid "Two patients cannot have the same value."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_identifier__type_id
+msgid "Type"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model,name:om_health.model_om_health_identifier_type
+msgid "Type of Patient Identifier"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_encounter__activity_exception_decoration
+#: model:ir.model.fields,help:om_health.field_om_health_patient__activity_exception_decoration
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: om_health
+#: model:ir.actions.act_window,name:om_health.om_health_identifier_type_action
+#: model:ir.ui.menu,name:om_health.menu_identifier_types
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_identifier_type_view_list
+msgid "Types of Identifiers"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_patient__sex__unknown
+msgid "Unknown"
+msgstr ""
+
+#. module: om_health
+#. odoo-python
+#: code:addons/om_health/models/om_health_patient.py:0
+msgid "Unknown %s"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access__date_end
+msgid "Until"
+msgstr ""
+
+#. module: om_health
+#: model:om.health.specialty,name:om_health.specialty_urology
+msgid "Urology"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_patient__barcode
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__barcode
+msgid "Use a barcode to identify this contact."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_access_log__user_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_emergency_access__user_id
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__user_id
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_access_log_view_search
+msgid "User"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__user_ids
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__user_ids
+msgid "Users"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__practitioner_id
+msgid "Usual Practitioner"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model,name:om_health.model_om_health_encounter
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_encounter_view_form
+msgid "Visit"
+msgstr ""
+
+#. module: om_health
+#: model:ir.actions.act_window,name:om_health.om_health_encounter_action
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__encounter_ids
+#: model:ir.ui.menu,name:om_health.menu_encounters
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_encounter_view_calendar
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_encounter_view_list
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_encounter_view_search
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_form
+msgid "Visits"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields.selection,name:om_health.selection__om_health_location__kind__ward
+msgid "Ward"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__website
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__website
+msgid "Website Link"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_encounter_view_form
+msgid "What brings the patient, in their own words"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_patient__tz
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__tz
+msgid ""
+"When printing documents and exporting/importing data, time values are computed according to this timezone.\n"
+"If the timezone is not set, UTC (Coordinated Universal Time) is used.\n"
+"Anywhere else, time values are computed according to the time offset of your web client."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__location_ids
+msgid "Where this person works. Nurses see the open visits of these places."
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,help:om_health.field_om_health_patient__vat
+#: model:ir.model.fields,help:om_health.field_om_health_practitioner__vat
+msgid "You can use '/' to indicate that the customer has no Tax ID."
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_form
+msgid "ZIP"
+msgstr ""
+
+#. module: om_health
+#: model:ir.model.fields,field_description:om_health.field_om_health_patient__zip
+#: model:ir.model.fields,field_description:om_health.field_om_health_practitioner__zip
+msgid "Zip"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_practitioner_view_form
+msgid "e.g. Dr. Amina Njoroge"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_patient_view_form
+msgid "e.g. Maria Lopez"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_emergency_access_wizard_view_form
+msgid "e.g. Unconscious patient in the waiting room"
+msgstr ""
+
+#. module: om_health
+#: model_terms:ir.ui.view,arch_db:om_health.om_health_identifier_type_view_list
+msgid "e.g. [0-9]{12}"
+msgstr ""

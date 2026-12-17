@@ -1,0 +1,38 @@
+id,name,model_id,group_id/id,operation,domain
+patient_reception,Patient: reception,om.health.patient,om_health.group_health_reception,cru,
+patient_care,Patient: in my care,om.health.patient,om_health.group_health_clinical,cru,"[('in_my_care', '=', True)]"
+patient_billing,Patient: billing,om.health.patient,om_health.group_health_billing,r,
+patient_manager,Patient: manager,om.health.patient,om_health.group_health_manager,cru,
+patient_company,Patient: companies,om.health.patient,,crud,"[('company_id', 'in', company_ids + [False])]"
+identifier_reception,identifier: reception,om.health.identifier,om_health.group_health_reception,crud,
+identifier_care,identifier: in my care,om.health.identifier,om_health.group_health_clinical,crud,"[('patient_id', 'any', [('in_my_care', '=', True)])]"
+identifier_billing,identifier: billing,om.health.identifier,om_health.group_health_billing,r,
+identifier_manager,identifier: manager,om.health.identifier,om_health.group_health_manager,crud,
+identifier_company,identifier: companies,om.health.identifier,,crud,"[('patient_id.company_id', 'in', company_ids + [False])]"
+contact_reception,contact: reception,om.health.patient.contact,om_health.group_health_reception,crud,
+contact_care,contact: in my care,om.health.patient.contact,om_health.group_health_clinical,crud,"[('patient_id', 'any', [('in_my_care', '=', True)])]"
+contact_billing,contact: billing,om.health.patient.contact,om_health.group_health_billing,r,
+contact_manager,contact: manager,om.health.patient.contact,om_health.group_health_manager,crud,
+contact_company,contact: companies,om.health.patient.contact,,crud,"[('patient_id.company_id', 'in', company_ids + [False])]"
+encounter_reception,Visit: reception,om.health.encounter,om_health.group_health_reception,crud,
+encounter_care,Visit: in my care,om.health.encounter,om_health.group_health_clinical,crud,"[('in_my_care', '=', True)]"
+encounter_billing,Visit: billing,om.health.encounter,om_health.group_health_billing,r,
+encounter_manager,Visit: manager,om.health.encounter,om_health.group_health_manager,r,
+encounter_company,Visit: companies,om.health.encounter,,crud,"[('company_id', 'in', company_ids)]"
+practitioner_user,practitioner: any role,om.health.practitioner,om_health.group_health_user,r,
+practitioner_manager,practitioner: manager,om.health.practitioner,om_health.group_health_manager,crud,
+practitioner_company,practitioner: companies,om.health.practitioner,,crud,"[('company_id', 'in', company_ids + [False])]"
+location_user,location: any role,om.health.location,om_health.group_health_user,r,
+location_manager,location: manager,om.health.location,om_health.group_health_manager,crud,
+location_company,location: companies,om.health.location,,crud,"[('company_id', 'in', company_ids)]"
+specialty_user,specialty: any role,om.health.specialty,om_health.group_health_user,r,
+specialty_manager,specialty: manager,om.health.specialty,om_health.group_health_manager,crud,
+identifier_type_user,identifier_type: any role,om.health.identifier.type,om_health.group_health_user,r,
+identifier_type_manager,identifier_type: manager,om.health.identifier.type,om_health.group_health_manager,crud,
+access_log_manager,access_log: manager,om.health.access.log,om_health.group_health_manager,r,
+access_log_company,access_log: companies,om.health.access.log,,crud,"[('company_id', 'in', company_ids)]"
+emergency_access_manager,emergency_access: manager,om.health.emergency.access,om_health.group_health_manager,r,
+emergency_access_company,emergency_access: companies,om.health.emergency.access,,crud,"[('company_id', 'in', company_ids)]"
+emergency_access_own,Emergency access: own,om.health.emergency.access,om_health.group_health_clinical,r,"[('user_id', '=', user.id)]"
+emergency_wizard_care,Emergency access wizard,om.health.emergency.access.wizard,om_health.group_health_clinical,cru,
+merge_wizard_manager,Merge wizard,om.health.patient.merge.wizard,om_health.group_health_manager,cru,

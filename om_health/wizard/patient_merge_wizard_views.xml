@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="om_health_patient_merge_wizard_view_form" model="ir.ui.view">
+        <field name="name">om.health.patient.merge.wizard.form</field>
+        <field name="model">om.health.patient.merge.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Merge Two Patient Files">
+                <div class="alert alert-warning" role="alert">
+                    The visits and the identifiers of the duplicate move to the file to keep. This cannot be undone.
+                </div>
+                <group>
+                    <field name="patient_id" options="{'no_create': True}"/>
+                    <field name="source_id" options="{'no_create': True}"/>
+                </group>
+                <footer>
+                    <button name="action_merge" type="object" string="Merge" class="btn-primary" data-hotkey="q"
+                            confirm="Are both files of the same person?"/>
+                    <button special="cancel" string="Cancel" data-hotkey="x"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="om_health_patient_merge_action" model="ir.actions.act_window">
+        <field name="name">Merge Two Patient Files</field>
+        <field name="res_model">om.health.patient.merge.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>
