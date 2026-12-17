@@ -1,0 +1,15 @@
+{
+    'name': 'Health Insurance',
+    'version': '20.0.0.1.0',
+    'category': 'Health',
+    'summary': 'Cover, approval, patient and insurer shares',
+    'author': 'Odoo Mates',
+    'maintainer': 'Odoo Mates',
+    'website': 'https://github.com/odoomates/health',
+    'license': 'LGPL-3',
+    'depends': ['om_health_account'],
+    'data': [
+    ],
+    # planned: set to True with the first working version
+    'installable': False,
+}

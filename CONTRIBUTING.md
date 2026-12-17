@@ -20,6 +20,8 @@
    week to learn that the design does not fit.
 4. **Send a small first pull request**, marked as draft: models, access rights and
    one test. We review early and help you with the rest.
+   The folder of the app is already there. Set `installable` to `True` in its manifest
+   with the first version that works, and write the stage in its README.
 5. **Complete it**: screens, demo data, README, tests.
 
 Stuck? Say so in the pull request. We can suggest the code, write a test with you
