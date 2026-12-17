@@ -1,0 +1,30 @@
+name: Propose an app
+description: An app that is not in the list yet
+title: "om_health_...: "
+labels: ["proposal"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Who uses it, and for what?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: What does it do, and what is left out of the first version?
+  - type: dropdown
+    id: build
+    attributes:
+      label: Do you want to build it?
+      options:
+        - Yes, I take it
+        - Yes, with somebody else
+        - No, it is an idea
+    validations:
+      required: true
+  - type: input
+    id: tester
+    attributes:
+      label: Who can test it?
+      description: A clinic, a colleague, yourself. No personal data of patients.

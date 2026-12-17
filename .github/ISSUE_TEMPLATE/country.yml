@@ -1,0 +1,32 @@
+name: Start a country
+description: Identifiers, legal forms and claims of your country
+title: "om_health_xx: country name"
+labels: ["country"]
+body:
+  - type: input
+    id: country
+    attributes:
+      label: Country
+    validations:
+      required: true
+  - type: textarea
+    id: rules
+    attributes:
+      label: What is needed there?
+      description: Patient identifiers, legal forms, services for prescriptions or claims. Links to public documentation help.
+    validations:
+      required: true
+  - type: dropdown
+    id: build
+    attributes:
+      label: Do you want to build it?
+      options:
+        - Yes, I take it
+        - Yes, with somebody else
+        - No, I can help with the rules
+    validations:
+      required: true
+  - type: input
+    id: tester
+    attributes:
+      label: Who can test it against the real rules?
