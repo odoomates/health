@@ -14,8 +14,8 @@
 1. **Claim it.** Comment "I take this" on the issue of the app. The first one gets it:
    we assign the issue and change its label to *taken*. One person, or one team, per app.
    Please do not start before you are assigned. No issue for your app? Open one first.
-2. **Write a short design** in the issue, half a page: who uses it, the models
-   and main fields, the screens, what each role sees. There is a template below.
+2. **Read `PLAN.md`** in the folder of the app. Write in the issue what you would change
+   or leave out. A new app has no plan yet: use the template below.
 3. **Agree.** We answer with questions or a go. Nobody should write code for a
    week to learn that the design does not fit.
 4. **Send a small first pull request**, marked as draft: models, access rights and
@@ -37,6 +37,12 @@ work keeps your name on it.
     What each role sees:
     What is left out of the first version:
     Who will test it:
+
+## Building with AI
+
+Fine, and the tools find our rules in [AGENTS.md](AGENTS.md). You stay the author: you read
+the code, you tried it, and you can explain it in the review. A pull request that nobody
+tried goes back to draft.
 
 ## Rules
 

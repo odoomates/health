@@ -34,8 +34,9 @@ flowchart LR
 **The number on the right is the issue of the app. Its assignee is the one building it.**
 Nobody assigned? It is yours if you want it.
 
-Each app already has its folder here, empty for now: the right name, the dependencies
-and a place for your code.
+Each app already has its folder here: the right name, the dependencies and a
+**`PLAN.md`** that tells what to build: users, models, screens, roles and when it is done.
+Start there.
 
 ### 🧱 Core, built by Odoo Mates
 
@@ -100,6 +101,25 @@ it. No time any more? Just say so, and it is free again. No hard feelings.
 
 You do not work alone: we help with the design, review the code early and test it
 with you. The details are in the [contribution guide](CONTRIBUTING.md).
+
+## 🤖 Building with AI? Welcome
+
+Vibe coding is fine here. Open the repository in Claude Code, Codex, Cursor or the tool
+you like: it finds our rules in [`AGENTS.md`](AGENTS.md). Then, for the app you took:
+
+> Read AGENTS.md and om_health_vaccination/PLAN.md. Tell me what is unclear, then build
+> the models and the access rights with their tests. No screens yet.
+
+1. **Take the app first**, like everybody else.
+2. **Small steps.** Models and access rights, then screens, then the printout.
+3. **Try it yourself**, with the demo data and as a reception user too.
+4. **You answer for the code.** In the review we ask you, not your tool. Say in the pull
+   request what you tried and what you did not.
+
+For better Odoo 20 code, add our free
+[Odoo development skill](https://github.com/odoomates/odoo-development-skills) to your tool.
+
+Never paste real patient data into an AI tool.
 
 ## 💬 Not a developer? We need you even more
 
