@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.om.health</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Health" string="Health" name="om_health" groups="om_health.group_health_manager">
+                    <block title="Privacy" id="health_privacy">
+                        <setting id="health_care_scope" company_dependent="1" help="A small practice may let everybody see all the patients. Each opening of a file is logged in both cases.">
+                            <field name="health_care_scope" widget="radio"/>
+                        </setting>
+                        <setting id="health_emergency" company_dependent="1" string="Emergency Access" help="How long a practitioner keeps the access to a file opened in an emergency.">
+                            <div class="d-flex">
+                                <field name="health_emergency_hours" class="oe_inline"/><span class="ms-2">hours</span>
+                            </div>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="om_health_settings_action" model="ir.actions.act_window">
+        <field name="name">Settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="context">{'module': 'om_health'}</field>
+    </record>
+</odoo>

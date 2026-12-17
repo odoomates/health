@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="om_health_emergency_access_wizard_view_form" model="ir.ui.view">
+        <field name="name">om.health.emergency.access.wizard.form</field>
+        <field name="model">om.health.emergency.access.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Emergency Access">
+                <div class="alert alert-warning" role="alert">
+                    Only to take care of a patient now. The access is logged with your reason, and the health managers are told.
+                </div>
+                <group>
+                    <group string="Find by Number">
+                        <field name="number"/>
+                    </group>
+                    <group string="Or by Name">
+                        <field name="name"/>
+                        <field name="birth_date"/>
+                    </group>
+                </group>
+                <group>
+                    <field name="reason" placeholder="e.g. Unconscious patient in the waiting room"/>
+                </group>
+                <footer>
+                    <button name="action_open" type="object" string="Open the File" class="btn-primary" data-hotkey="q"/>
+                    <button special="cancel" string="Cancel" data-hotkey="x"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="om_health_emergency_access_wizard_action" model="ir.actions.act_window">
+        <field name="name">Emergency Access</field>
+        <field name="res_model">om.health.emergency.access.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

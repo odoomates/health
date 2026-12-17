@@ -8,8 +8,9 @@ with wards. Planned in the open, built together.**
 ![Odoo 20.0](https://img.shields.io/badge/Odoo-20.0%20Community-714B67)
 ![License LGPL-3](https://img.shields.io/badge/license-LGPL--3-blue)
 
-> 🚧 **We are at the planning stage.** There is no app to install yet. The best
-> moment to join: what you say now shapes the design.
+> 🚧 **We are at the start.** The base app, [`om_health`](om_health), can be tried with demo
+> data (alpha). The others are planned. The best moment to join: what you say now shapes
+> the design.
 
 ## The idea
 

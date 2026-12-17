@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="specialty_anesthesiology" model="om.health.specialty">
+            <field name="name">Anesthesiology</field>
+        </record>
+        <record id="specialty_cardiology" model="om.health.specialty">
+            <field name="name">Cardiology</field>
+        </record>
+        <record id="specialty_dentistry" model="om.health.specialty">
+            <field name="name">Dentistry</field>
+        </record>
+        <record id="specialty_dermatology" model="om.health.specialty">
+            <field name="name">Dermatology</field>
+        </record>
+        <record id="specialty_emergency_medicine" model="om.health.specialty">
+            <field name="name">Emergency Medicine</field>
+        </record>
+        <record id="specialty_general_practice" model="om.health.specialty">
+            <field name="name">General Practice</field>
+        </record>
+        <record id="specialty_gynecology_and_obstetrics" model="om.health.specialty">
+            <field name="name">Gynecology and Obstetrics</field>
+        </record>
+        <record id="specialty_internal_medicine" model="om.health.specialty">
+            <field name="name">Internal Medicine</field>
+        </record>
+        <record id="specialty_neurology" model="om.health.specialty">
+            <field name="name">Neurology</field>
+        </record>
+        <record id="specialty_ophthalmology" model="om.health.specialty">
+            <field name="name">Ophthalmology</field>
+        </record>
+        <record id="specialty_orthopedics" model="om.health.specialty">
+            <field name="name">Orthopedics</field>
+        </record>
+        <record id="specialty_otorhinolaryngology" model="om.health.specialty">
+            <field name="name">Otorhinolaryngology</field>
+        </record>
+        <record id="specialty_pediatrics" model="om.health.specialty">
+            <field name="name">Pediatrics</field>
+        </record>
+        <record id="specialty_physiotherapy" model="om.health.specialty">
+            <field name="name">Physiotherapy</field>
+        </record>
+        <record id="specialty_psychiatry" model="om.health.specialty">
+            <field name="name">Psychiatry</field>
+        </record>
+        <record id="specialty_radiology" model="om.health.specialty">
+            <field name="name">Radiology</field>
+        </record>
+        <record id="specialty_surgery" model="om.health.specialty">
+            <field name="name">Surgery</field>
+        </record>
+        <record id="specialty_urology" model="om.health.specialty">
+            <field name="name">Urology</field>
+        </record>
+    </data>
+</odoo>

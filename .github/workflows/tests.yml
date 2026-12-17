@@ -1,0 +1,66 @@
+name: tests
+
+on:
+  pull_request:
+  push:
+    branches: ['20.0']
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: odoo
+          POSTGRES_PASSWORD: odoo
+          POSTGRES_DB: postgres
+        ports: ['5432:5432']
+        options: --health-cmd pg_isready --health-interval 5s --health-retries 10
+    env:
+      PGHOST: localhost
+      PGUSER: odoo
+      PGPASSWORD: odoo
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: health
+      - uses: actions/checkout@v4
+        with:
+          repository: odoo/odoo
+          ref: '20.0'
+          path: odoo
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: odoo/requirements.txt
+      - name: Install Odoo
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -qy libldap2-dev libsasl2-dev libpq-dev
+          pip install -q -r odoo/requirements.txt markdown2
+      - name: Install the apps and run their tests
+        run: |
+          modules=$(python - <<'EOF'
+          import ast, pathlib
+          manifests = pathlib.Path('health').glob('*/__manifest__.py')
+          print(','.join(sorted(
+              path.parent.name for path in manifests
+              if ast.literal_eval(path.read_text()).get('installable', True)
+          )))
+          EOF
+          )
+          echo "Apps: $modules"
+          run() {
+            python odoo/odoo-bin -d test --db_host localhost --db_user odoo --db_password odoo \
+              --addons-path=odoo/addons,health --stop-after-init "$@" 2>&1 | tee -a odoo.log
+            return "${PIPESTATUS[0]}"
+          }
+          run -i "$modules" --with-demo --test-tags "/${modules//,/,/}"
+          run -u "$modules"
+          if grep -E " (WARNING|ERROR|CRITICAL) test " odoo.log; then exit 1; fi
