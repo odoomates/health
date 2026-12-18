@@ -121,6 +121,16 @@ For better Odoo 20 code, add our free
 
 Never paste real patient data into an AI tool.
 
+## 🧪 Try it in your browser
+
+Every branch and pull request runs in a [GitHub Codespace](https://docs.github.com/codespaces), with nothing to install:
+Odoo 20 starts with the modules of that branch installed, on a new database with demo data.
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/odoomates/health?quickstart=1)
+
+On a pull request: **Code**, then **Codespaces**, then **Create codespace**. Odoo opens on port 8069, sign in with
+`admin` / `admin`. The codespace uses the free hours of your GitHub account and stops by itself when unused.
+
 ## 💬 Not a developer? We need you even more
 
 Doctors, nurses, pharmacists, receptionists and clinic managers know what
