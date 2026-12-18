@@ -1,0 +1,16 @@
+name: preview
+on:
+  issue_comment:
+    types: [created]
+  pull_request_target:
+    types: [opened, closed]
+  schedule:
+    - cron: '0 3 * * *'
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+jobs:
+  preview:
+    uses: odoomates/mergebot/.github/workflows/preview.yml@main
+    secrets: inherit
