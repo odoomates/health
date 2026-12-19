@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="om_health_access_log_view_list" model="ir.ui.view">
+        <field name="name">om.health.access.log.list</field>
+        <field name="model">om.health.access.log</field>
+        <field name="arch" type="xml">
+            <list string="Access Log" create="0" edit="0" delete="0">
+                <field name="date"/>
+                <field name="user_id"/>
+                <field name="patient_id"/>
+                <field name="kind" widget="badge" decoration-danger="kind == 'emergency'" decoration-warning="kind in ('export', 'print')"/>
+                <field name="note"/>
+                <field name="res_model" optional="hide"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="om_health_access_log_view_search" model="ir.ui.view">
+        <field name="name">om.health.access.log.search</field>
+        <field name="model">om.health.access.log</field>
+        <field name="arch" type="xml">
+            <search string="Access Log">
+                <field name="patient_id"/>
+                <field name="user_id"/>
+                <filter name="emergency" string="Emergency Access" domain="[('kind', '=', 'emergency')]"/>
+                <filter name="out" string="Exported or Printed" domain="[('kind', 'in', ('export', 'print'))]"/>
+                <separator/>
+                <filter name="date" date="date"/>
+                <group>
+                    <filter name="group_user" string="User" context="{'group_by': 'user_id'}"/>
+                    <filter name="group_patient" string="Patient" context="{'group_by': 'patient_id'}"/>
+                    <filter name="group_kind" string="Kind" context="{'group_by': 'kind'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="om_health_access_log_action" model="ir.actions.act_window">
+        <field name="name">Access Log</field>
+        <field name="res_model">om.health.access.log</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <record id="om_health_emergency_access_view_list" model="ir.ui.view">
+        <field name="name">om.health.emergency.access.list</field>
+        <field name="model">om.health.emergency.access</field>
+        <field name="arch" type="xml">
+            <list string="Emergency Accesses" create="0" edit="0" delete="0">
+                <field name="create_date" string="Date"/>
+                <field name="user_id"/>
+                <field name="patient_id"/>
+                <field name="reason"/>
+                <field name="date_end"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="om_health_emergency_access_action" model="ir.actions.act_window">
+        <field name="name">Emergency Accesses</field>
+        <field name="res_model">om.health.emergency.access</field>
+        <field name="view_mode">list</field>
+    </record>
+</odoo>

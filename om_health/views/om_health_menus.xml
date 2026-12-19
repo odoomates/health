@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_root" name="Health" groups="om_health.group_health_user" sequence="50" web_icon="om_health,static/description/icon.png">
+        <menuitem id="menu_encounters" action="om_health_encounter_action" sequence="10"/>
+        <menuitem id="menu_patients" action="om_health_patient_action" sequence="20"/>
+        <menuitem id="menu_emergency" action="om_health_emergency_access_wizard_action" groups="om_health.group_health_clinical" sequence="30"/>
+        <menuitem id="menu_privacy" name="Privacy" groups="om_health.group_health_manager" sequence="80">
+            <menuitem id="menu_access_log" action="om_health_access_log_action" sequence="10"/>
+            <menuitem id="menu_emergency_accesses" action="om_health_emergency_access_action" sequence="20"/>
+        </menuitem>
+        <menuitem id="menu_configuration" name="Configuration" groups="om_health.group_health_manager" sequence="90">
+            <menuitem id="menu_settings" action="om_health_settings_action" groups="base.group_system" sequence="10"/>
+            <menuitem id="menu_practitioners" action="om_health_practitioner_action" sequence="20"/>
+            <menuitem id="menu_locations" action="om_health_location_action" sequence="30"/>
+            <menuitem id="menu_specialties" action="om_health_specialty_action" sequence="40"/>
+            <menuitem id="menu_identifier_types" action="om_health_identifier_type_action" sequence="50"/>
+        </menuitem>
+    </menuitem>
+</odoo>

@@ -9,7 +9,25 @@
     'license': 'LGPL-3',
     'depends': ['mail'],
     'data': [
+        'security/security.xml',
+        'security/ir.access.csv',
+        'data/ir_sequence_data.xml',
+        'data/om_health_specialty_data.xml',
+        'data/om_health_identifier_type_data.xml',
+        'wizard/emergency_access_wizard_views.xml',
+        'wizard/patient_merge_wizard_views.xml',
+        'views/om_health_encounter_views.xml',
+        'views/om_health_patient_views.xml',
+        'views/om_health_practitioner_views.xml',
+        'views/om_health_location_views.xml',
+        'views/om_health_access_log_views.xml',
+        'views/om_health_configuration_views.xml',
+        'views/res_config_settings_views.xml',
+        'views/om_health_menus.xml',
     ],
-    # planned: set to True with the first working version
-    'installable': False,
+    'demo': [
+        'demo/om_health_demo.xml',
+    ],
+    'installable': True,
+    'application': True,
 }

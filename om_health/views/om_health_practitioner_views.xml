@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="om_health_practitioner_view_form" model="ir.ui.view">
+        <field name="name">om.health.practitioner.form</field>
+        <field name="model">om.health.practitioner</field>
+        <field name="arch" type="xml">
+            <form string="Practitioner">
+                <sheet>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <div class="oe_title">
+                        <label for="name" string="Name"/>
+                        <h1><field name="name" required="not user_id" placeholder="e.g. Dr. Amina Njoroge"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="profession"/>
+                            <field name="specialty_ids" widget="many2many_tags"/>
+                            <field name="license_number"/>
+                            <field name="license_expiry" decoration-danger="is_license_expired"/>
+                            <field name="is_license_expired" invisible="1"/>
+                        </group>
+                        <group>
+                            <field name="user_id" readonly="id" force_save="1"/>
+                            <field name="location_ids" widget="many2many_tags"/>
+                            <field name="phone" widget="phone"/>
+                            <field name="email" widget="email"/>
+                            <field name="company_id" groups="base.group_multi_company" placeholder="All companies"/>
+                            <field name="active" invisible="1"/>
+                        </group>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="om_health_practitioner_view_list" model="ir.ui.view">
+        <field name="name">om.health.practitioner.list</field>
+        <field name="model">om.health.practitioner</field>
+        <field name="arch" type="xml">
+            <list string="Practitioners">
+                <field name="name"/>
+                <field name="profession"/>
+                <field name="specialty_ids" widget="many2many_tags"/>
+                <field name="license_number" optional="show"/>
+                <field name="is_license_expired" column_invisible="1"/>
+                <field name="license_expiry" optional="show" decoration-danger="is_license_expired"/>
+                <field name="user_id" optional="show"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="om_health_practitioner_view_search" model="ir.ui.view">
+        <field name="name">om.health.practitioner.search</field>
+        <field name="model">om.health.practitioner</field>
+        <field name="arch" type="xml">
+            <search string="Practitioners">
+                <field name="name"/>
+                <field name="specialty_ids"/>
+                <field name="license_number"/>
+                <filter name="expired" string="License Expired" domain="[('license_expiry', '&lt;', 'today')]"/>
+                <separator/>
+                <filter name="inactive" string="Archived" domain="[('active', '=', False)]"/>
+                <group>
+                    <filter name="group_profession" string="Profession" context="{'group_by': 'profession'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="om_health_practitioner_action" model="ir.actions.act_window">
+        <field name="name">Practitioners</field>
+        <field name="res_model">om.health.practitioner</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Add the people who take care of patients</p>
+            <p>Choose their login too: it is how they find their patients.</p>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="identifier_type_national_id" model="om.health.identifier.type">
+            <field name="name">National ID</field>
+            <field name="sequence">10</field>
+        </record>
+        <record id="identifier_type_passport" model="om.health.identifier.type">
+            <field name="name">Passport</field>
+            <field name="sequence">20</field>
+        </record>
+        <record id="identifier_type_insurance_card" model="om.health.identifier.type">
+            <field name="name">Insurance Card</field>
+            <field name="sequence">30</field>
+            <field name="is_unique" eval="False"/>
+        </record>
+        <record id="identifier_type_old_number" model="om.health.identifier.type">
+            <field name="name">Number in the Old System</field>
+            <field name="sequence">40</field>
+        </record>
+    </data>
+</odoo>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="om_health_specialty_view_list" model="ir.ui.view">
+        <field name="name">om.health.specialty.list</field>
+        <field name="model">om.health.specialty</field>
+        <field name="arch" type="xml">
+            <list string="Specialties" editable="bottom">
+                <field name="name"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="om_health_specialty_action" model="ir.actions.act_window">
+        <field name="name">Specialties</field>
+        <field name="res_model">om.health.specialty</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <record id="om_health_identifier_type_view_list" model="ir.ui.view">
+        <field name="name">om.health.identifier.type.list</field>
+        <field name="model">om.health.identifier.type</field>
+        <field name="arch" type="xml">
+            <list string="Types of Identifiers" editable="bottom">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="country_id"/>
+                <field name="pattern" placeholder="e.g. [0-9]{12}"/>
+                <field name="is_unique"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="om_health_identifier_type_action" model="ir.actions.act_window">
+        <field name="name">Types of Identifiers</field>
+        <field name="res_model">om.health.identifier.type</field>
+        <field name="view_mode">list</field>
+    </record>
+</odoo>
