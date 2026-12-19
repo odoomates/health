@@ -4,7 +4,7 @@ The form of an eye exam and the prescription of glasses or lenses.
 
 | | |
 |---|---|
-| Issue, and who builds it | [#31](https://github.com/odoomates/health/issues/31) |
+| Issue, and who builds it | [#31](https://github.com/odoomates/medical/issues/31) |
 | Depends on | `om_health_record` |
 | Stage | planned |
 

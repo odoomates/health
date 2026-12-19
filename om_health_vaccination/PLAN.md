@@ -4,7 +4,7 @@ The vaccines a patient got, the next ones, and the card.
 
 | | |
 |---|---|
-| Issue, and who builds it | [#18](https://github.com/odoomates/health/issues/18) |
+| Issue, and who builds it | [#18](https://github.com/odoomates/medical/issues/18) |
 | Depends on | `om_health_record` |
 | Stage | planned |
 

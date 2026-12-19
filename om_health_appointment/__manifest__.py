@@ -5,7 +5,7 @@
     'summary': 'Bookings become visits, check-in and waiting list',
     'author': 'Odoo Mates',
     'maintainer': 'Odoo Mates',
-    'website': 'https://github.com/odoomates/health',
+    'website': 'https://github.com/odoomates/medical',
     'license': 'LGPL-3',
     'depends': ['om_health', 'om_appointment'],
     'data': [

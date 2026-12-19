@@ -4,7 +4,7 @@ A practitioner who is also an employee is kept in one place.
 
 | | |
 |---|---|
-| Issue, and who builds it | [#21](https://github.com/odoomates/health/issues/21) |
+| Issue, and who builds it | [#21](https://github.com/odoomates/medical/issues/21) |
 | Depends on | `om_health`, `hr` |
 | Stage | planned |
 

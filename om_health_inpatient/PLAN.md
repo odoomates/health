@@ -4,7 +4,7 @@ Admit a patient to a bed, move them, discharge them.
 
 | | |
 |---|---|
-| Issue, and who builds it | [#22](https://github.com/odoomates/health/issues/22) |
+| Issue, and who builds it | [#22](https://github.com/odoomates/medical/issues/22) |
 | Depends on | `om_health_record` |
 | Stage | planned |
 

@@ -5,7 +5,7 @@
     'summary': 'Rounds, planned care and medicine given',
     'author': 'Odoo Mates',
     'maintainer': 'Odoo Mates',
-    'website': 'https://github.com/odoomates/health',
+    'website': 'https://github.com/odoomates/medical',
     'license': 'LGPL-3',
     'depends': ['om_health_inpatient', 'om_health_prescription'],
     'data': [

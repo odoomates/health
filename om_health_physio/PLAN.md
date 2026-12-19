@@ -4,7 +4,7 @@ A prescribed series of sessions, what was done, how many are left.
 
 | | |
 |---|---|
-| Issue, and who builds it | [#33](https://github.com/odoomates/health/issues/33) |
+| Issue, and who builds it | [#33](https://github.com/odoomates/medical/issues/33) |
 | Depends on | `om_health_record` |
 | Stage | planned |
 

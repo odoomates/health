@@ -4,7 +4,7 @@ Lists of codes that other apps pick from: diagnoses, procedures, tests, and thei
 
 | | |
 |---|---|
-| Issue, and who builds it | [#10](https://github.com/odoomates/health/issues/10) |
+| Issue, and who builds it | [#10](https://github.com/odoomates/medical/issues/10) |
 | Depends on | `om_health` |
 | Stage | planned |
 

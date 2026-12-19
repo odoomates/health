@@ -4,7 +4,7 @@ Dispense a prescription from the stock of Odoo.
 
 | | |
 |---|---|
-| Issue, and who builds it | [#26](https://github.com/odoomates/health/issues/26) |
+| Issue, and who builds it | [#26](https://github.com/odoomates/medical/issues/26) |
 | Depends on | `om_health_prescription`, `stock` |
 | Stage | planned |
 

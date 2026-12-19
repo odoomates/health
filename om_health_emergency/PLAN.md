@@ -4,7 +4,7 @@ Register fast, sort by urgency, follow the waiting room.
 
 | | |
 |---|---|
-| Issue, and who builds it | [#28](https://github.com/odoomates/health/issues/28) |
+| Issue, and who builds it | [#28](https://github.com/odoomates/medical/issues/28) |
 | Depends on | `om_health_record` |
 | Stage | planned |
 

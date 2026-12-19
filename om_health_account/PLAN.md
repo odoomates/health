@@ -4,7 +4,7 @@ What was done in a visit is charged, and the charges become an invoice in Odoo.
 
 | | |
 |---|---|
-| Issue, and who builds it | [#14](https://github.com/odoomates/health/issues/14) |
+| Issue, and who builds it | [#14](https://github.com/odoomates/medical/issues/14) |
 | Depends on | `om_health`, `account` |
 | Stage | planned |
 

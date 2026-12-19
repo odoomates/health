@@ -4,7 +4,7 @@ A booking, online or by phone, becomes a visit. The reception sees who is here a
 
 | | |
 |---|---|
-| Issue, and who builds it | [#12](https://github.com/odoomates/health/issues/12) |
+| Issue, and who builds it | [#12](https://github.com/odoomates/medical/issues/12) |
 | Depends on | `om_health`, `om_appointment` |
 | Stage | planned |
 

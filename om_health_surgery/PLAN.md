@@ -4,7 +4,7 @@ Plan the operating rooms, the team and the safety checks, and write the report.
 
 | | |
 |---|---|
-| Issue, and who builds it | [#27](https://github.com/odoomates/health/issues/27) |
+| Issue, and who builds it | [#27](https://github.com/odoomates/medical/issues/27) |
 | Depends on | `om_health_record` |
 | Stage | planned |
 

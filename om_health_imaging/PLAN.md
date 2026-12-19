@@ -4,7 +4,7 @@ Requests of X-ray, scan or ultrasound, their planning and the report.
 
 | | |
 |---|---|
-| Issue, and who builds it | [#25](https://github.com/odoomates/health/issues/25) |
+| Issue, and who builds it | [#25](https://github.com/odoomates/medical/issues/25) |
 | Depends on | `om_health_record` |
 | Stage | planned |
 

@@ -5,7 +5,7 @@
     'summary': 'Test request, sample, result and report',
     'author': 'Odoo Mates',
     'maintainer': 'Odoo Mates',
-    'website': 'https://github.com/odoomates/health',
+    'website': 'https://github.com/odoomates/medical',
     'license': 'LGPL-3',
     'depends': ['om_health_record'],
     'data': [

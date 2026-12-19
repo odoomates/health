@@ -4,7 +4,7 @@ What has to be done on a ward in this shift, and what was done.
 
 | | |
 |---|---|
-| Issue, and who builds it | [#23](https://github.com/odoomates/health/issues/23) |
+| Issue, and who builds it | [#23](https://github.com/odoomates/medical/issues/23) |
 | Depends on | `om_health_inpatient`, `om_health_prescription` |
 | Stage | planned |
 

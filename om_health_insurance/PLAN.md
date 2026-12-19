@@ -4,7 +4,7 @@ Who pays what: the share of the insurer and of the patient.
 
 | | |
 |---|---|
-| Issue, and who builds it | [#29](https://github.com/odoomates/health/issues/29) |
+| Issue, and who builds it | [#29](https://github.com/odoomates/medical/issues/29) |
 | Depends on | `om_health_account` |
 | Stage | planned |
 
