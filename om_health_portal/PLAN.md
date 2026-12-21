@@ -4,7 +4,7 @@ Patients see their visits, shared documents and invoices on their own page.
 
 | | |
 |---|---|
-| Issue, and who builds it | [#16](https://github.com/odoomates/health/issues/16) |
+| Issue, and who builds it | [#16](https://github.com/odoomates/medical/issues/16) |
 | Depends on | `om_health`, `portal` |
 | Stage | planned |
 

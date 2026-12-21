@@ -5,7 +5,7 @@ who opened the file. Every other app is built on it.
 
 | | |
 |---|---|
-| Issue, and who builds it | [#9](https://github.com/odoomates/health/issues/9) |
+| Issue, and who builds it | [#9](https://github.com/odoomates/medical/issues/9) |
 | Depends on | `mail` |
 | Stage | being built |
 

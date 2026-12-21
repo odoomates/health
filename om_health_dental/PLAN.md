@@ -4,7 +4,7 @@ The chart of the teeth, the treatment plan and its estimate.
 
 | | |
 |---|---|
-| Issue, and who builds it | [#30](https://github.com/odoomates/health/issues/30) |
+| Issue, and who builds it | [#30](https://github.com/odoomates/medical/issues/30) |
 | Depends on | `om_health_record` |
 | Stage | planned |
 

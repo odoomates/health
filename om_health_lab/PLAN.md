@@ -4,7 +4,7 @@ From the request of a test to the report.
 
 | | |
 |---|---|
-| Issue, and who builds it | [#24](https://github.com/odoomates/health/issues/24) |
+| Issue, and who builds it | [#24](https://github.com/odoomates/medical/issues/24) |
 | Depends on | `om_health_record` |
 | Stage | planned |
 

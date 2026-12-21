@@ -4,7 +4,7 @@ The patient reads and signs a form: treatment, use of data, photos. The practice
 
 | | |
 |---|---|
-| Issue, and who builds it | [#15](https://github.com/odoomates/health/issues/15) |
+| Issue, and who builds it | [#15](https://github.com/odoomates/medical/issues/15) |
 | Depends on | `om_health` |
 | Stage | planned |
 

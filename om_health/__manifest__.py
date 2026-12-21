@@ -5,7 +5,7 @@
     'summary': 'Patients, practitioners, places, visits, roles and the log of who opened a file',
     'author': 'Odoo Mates',
     'maintainer': 'Odoo Mates',
-    'website': 'https://github.com/odoomates/health',
+    'website': 'https://github.com/odoomates/medical',
     'license': 'LGPL-3',
     'depends': ['mail'],
     'data': [

@@ -4,7 +4,7 @@ Follow a pregnancy to the birth, and open the file of the newborn.
 
 | | |
 |---|---|
-| Issue, and who builds it | [#32](https://github.com/odoomates/health/issues/32) |
+| Issue, and who builds it | [#32](https://github.com/odoomates/medical/issues/32) |
 | Depends on | `om_health_record` |
 | Stage | planned |
 

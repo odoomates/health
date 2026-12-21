@@ -4,7 +4,7 @@ The clinical entries of a visit. The heart of the suite for doctors and nurses, 
 
 | | |
 |---|---|
-| Issue, and who builds it | [#11](https://github.com/odoomates/health/issues/11) |
+| Issue, and who builds it | [#11](https://github.com/odoomates/medical/issues/11) |
 | Depends on | `om_health_code` |
 | Stage | planned |
 

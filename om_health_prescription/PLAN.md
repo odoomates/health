@@ -4,7 +4,7 @@ The practitioner writes a prescription in a visit, signs it and prints it.
 
 | | |
 |---|---|
-| Issue, and who builds it | [#13](https://github.com/odoomates/health/issues/13) |
+| Issue, and who builds it | [#13](https://github.com/odoomates/medical/issues/13) |
 | Depends on | `om_health_record`, `product` |
 | Stage | planned |
 
