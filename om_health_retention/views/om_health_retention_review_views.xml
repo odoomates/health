@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="om_health_retention_review_view_list" model="ir.ui.view">
+        <field name="name">om.health.retention.review.list</field>
+        <field name="model">om.health.retention.review</field>
+        <field name="arch" type="xml">
+            <list string="Files to Review" create="0" edit="0" delete="0">
+                <field name="patient_id"/>
+                <field name="rule_id" optional="hide"/>
+                <field name="end_date"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="om_health_retention_review_action" model="ir.actions.act_window">
+        <field name="name">Files to Review</field>
+        <field name="res_model">om.health.retention.review</field>
+        <field name="view_mode">list</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No file to review</p>
+            <p>A file appears here once its retention period has ended. Nothing is archived or
+                erased by itself.</p>
+        </field>
+    </record>
+</odoo>

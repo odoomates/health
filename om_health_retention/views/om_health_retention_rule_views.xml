@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="om_health_retention_rule_view_list" model="ir.ui.view">
+        <field name="name">om.health.retention.rule.list</field>
+        <field name="model">om.health.retention.rule</field>
+        <field name="arch" type="xml">
+            <list string="Retention Rules" editable="bottom">
+                <field name="name"/>
+                <field name="kind" optional="hide"/>
+                <field name="date_source"/>
+                <field name="amount"/>
+                <field name="unit"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="om_health_retention_rule_action" model="ir.actions.act_window">
+        <field name="name">Retention Rules</field>
+        <field name="res_model">om.health.retention.rule</field>
+        <field name="view_mode">list</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Add a retention rule</p>
+            <p>A rule says how long a kind of record is kept, and from which date. When several rules
+                fit a file, the longest one counts. The rules of a country come with its own app.</p>
+        </field>
+    </record>
+</odoo>

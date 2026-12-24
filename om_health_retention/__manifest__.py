@@ -1,0 +1,20 @@
+{
+    'name': 'Health Record Retention',
+    'version': '20.0.0.1.0',
+    'category': 'Health',
+    'summary': 'How long a patient file is kept, and the list of files whose period has ended',
+    'author': 'Odoo Mates',
+    'maintainer': 'Odoo Mates',
+    'website': 'https://github.com/odoomates/medical',
+    'license': 'LGPL-3',
+    'depends': ['om_health'],
+    'data': [
+        'security/ir.access.csv',
+        'data/ir_cron_data.xml',
+        'views/om_health_retention_rule_views.xml',
+        'views/om_health_retention_review_views.xml',
+        'views/res_config_settings_views.xml',
+        'views/om_health_menus.xml',
+    ],
+    'installable': True,
+}

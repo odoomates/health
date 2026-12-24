@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_retention_reviews" parent="om_health.menu_privacy" action="om_health_retention_review_action" sequence="30"/>
+    <menuitem id="menu_retention_rules" parent="om_health.menu_configuration" action="om_health_retention_rule_action" sequence="60"/>
+</odoo>
