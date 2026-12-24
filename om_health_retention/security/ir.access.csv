@@ -1,0 +1,5 @@
+id,name,model_id,group_id/id,operation,domain
+rule_manager,Retention rule: manager,om.health.retention.rule,om_health.group_health_manager,crud,
+rule_company,Retention rule: companies,om.health.retention.rule,,crud,"[('company_id', 'in', company_ids + [False])]"
+review_manager,File to review: manager,om.health.retention.review,om_health.group_health_manager,r,
+review_company,File to review: companies,om.health.retention.review,,crud,"[('patient_id.company_id', 'in', company_ids + [False])]"
